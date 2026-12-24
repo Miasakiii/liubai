@@ -102,7 +102,7 @@ function validateSeasonalInput(body) {
     return { valid: false, error: 'season 必须是字符串' };
   }
   if (weather && typeof weather !== 'string') {
-    return { valid: false, error: 'weather 必须是字符串' });
+    return { valid: false, error: 'weather 必须是字符串' };
   }
   if (time && typeof time !== 'string') {
     return { valid: false, error: 'time 必须是字符串' };
